@@ -8,7 +8,7 @@ A data analysis of student scores in Mathematics, English and Science using **Py
 - Creates `Total_Marks` and `Average_Marks` columns
 - Filters students with an average of 65 or more
 - Groups by gender and compares mean, max and min average marks
-- Visualizes results with a bar chart, histogram and box plot
+- Visualizes results with a bar chart, histogram, box plot and study-hours/average-marks scatter plot
 
 ## Key results
 | Metric | Value |
